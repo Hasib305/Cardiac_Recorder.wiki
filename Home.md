@@ -13,7 +13,7 @@
 ***
 # Important LInks
 ***
-* ## [https://github.com/Hasib305/FinalCardiac/blob/master/pladitor_diagram%20(1).png](UML DIAGRAM)
+* ## [UML DIAGRAM](https://github.com/Hasib305/FinalCardiac/blob/master/pladitor_diagram%20(1).png)
 * ## Java doc
 * ## Mockup
 ***
