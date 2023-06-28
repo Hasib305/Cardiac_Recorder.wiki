@@ -1,0 +1,24 @@
+# Welcome to Cardiac Recorder
+## Here details about android application 'CardiacRecord' can be found.
+***
+# Team Members
+***
+
+|Name:Md Kawsar ahmed kazol|Name:Nd hasib Hasan|
+|:----|:------|
+|Roll:1907063|Roll:1907089|
+|github profile : [kawsar](https://github.com/kazol196295)|Github profile : [hasib](https://github.com/hasib305)|
+|![kawsar](https://github.com/Hasib305/FinalCardiac/blob/master/343102222_1375054353054015_1633136556587328821_n.jpg)|![Hasib](https://github.com/Hasib305/FinalCardiac/blob/master/127815050_3525412287527814_2336707789911642915_n.jpg)|
+
+***
+# Important LInks
+***
+* ## UML diagram
+* ## Java doc
+* ## Mockup
+***
+# Final project Video
+video......
+***
+# Testing Video (UI,Intent,Continuous Integration Testing)
+video.....
