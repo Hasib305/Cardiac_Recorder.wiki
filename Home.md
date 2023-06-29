@@ -4,7 +4,7 @@
 # Team Members
 ***
 
-|Name:Md Kawsar ahmed kazol|Name:Nd hasib Hasan|
+|Name:Md Kawsar ahmed kazol|Name:Hasibul Hasan Hasib|
 |:----|:------|
 |Roll:1907063|Roll:1907089|
 |github profile : [kawsar](https://github.com/kazol196295)|Github profile : [hasib](https://github.com/hasib305)|
