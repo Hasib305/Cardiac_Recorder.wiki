@@ -14,7 +14,7 @@
 # Important Links
 ***
 * ## [UML DIAGRAM](https://github.com/Hasib305/FinalCardiac/blob/master/kazolUml.png)
-* ## [Java Doc](https://github.com/Hasib305/FinalCardiac/blob/master/index.html)
+* ## [Java Doc](https://hasib305.github.io/FinalCardiac/)
 * ## Mockup
 ***
 # Final project Video
