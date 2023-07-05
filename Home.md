@@ -18,7 +18,7 @@
 * ## Mockup
 ***
 # Final project Video
-video......
+[Video](https://drive.google.com/drive/folders/14YjqdgOysh98EaSrLx-L_SaSedppN7-9?usp=sharing)
 ***
-# Testing Video (UI,Intent,Continuous Integration Testing)
-video.....
+# Testing Video (UI,Intent)
+[video](https://github.com/Hasib305/FinalCardiac.git)
