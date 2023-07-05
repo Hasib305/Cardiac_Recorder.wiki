@@ -1,5 +1,5 @@
-# Welcome to Cardiac Recorder
-## Here details about android application 'CardiacRecord' can be found.
+# Welcome to Cardiac Record
+## The details about our android application 'CardiacRecord' is given bellow.
 ***
 # Team Members
 ***
@@ -11,7 +11,7 @@
 |![kawsar](https://github.com/Hasib305/FinalCardiac/blob/master/343102222_1375054353054015_1633136556587328821_n.jpg)|![Hasib](https://github.com/Hasib305/FinalCardiac/blob/master/127815050_3525412287527814_2336707789911642915_n.jpg)|
 
 ***
-# Important LInks
+# Important Links
 ***
 * ## [UML DIAGRAM](https://github.com/Hasib305/FinalCardiac/blob/master/kazolUml.png)
 * ## Java doc
