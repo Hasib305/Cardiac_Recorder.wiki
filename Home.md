@@ -53,7 +53,7 @@ CardiacRecord is an Android application that allows users to monitor their blood
 ***
 # [Final Project Video](https://drive.google.com/drive/folders/14YjqdgOysh98EaSrLx-L_SaSedppN7-9?usp=sharing)
 ***
-# [Testing Video (UI & Unit Test)](https://github.com/Hasib305/FinalCardiac.git)
+# [Testing Video (UI & Unit Test)](https://drive.google.com/drive/u/0/folders/1DeCdJMd3TRbE6i6WK2f1uIzajMcmm3N7)
 
 
 ## Getting Started
