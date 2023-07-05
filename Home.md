@@ -20,5 +20,5 @@
 # Final project Video
 [Video](https://drive.google.com/drive/folders/14YjqdgOysh98EaSrLx-L_SaSedppN7-9?usp=sharing)
 ***
-# Testing Video (UI,Intent)
+# Testing Video (UI & Unit Test)
 [video](https://github.com/Hasib305/FinalCardiac.git)
