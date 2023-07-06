@@ -8,7 +8,7 @@
 |:----|:------|
 |Roll:1907063|Roll:1907089|
 |github profile : [kawsar](https://github.com/kazol196295)|Github profile : [hasib](https://github.com/hasib305)|
-|![kawsar](https://github.com/Hasib305/FinalCardiac/blob/master/343102222_1375054353054015_1633136556587328821_n.jpg)|![Hasib](https://github.com/Hasib305/FinalCardiac/blob/master/127815050_3525412287527814_2336707789911642915_n.jpg)|
+|![kawsar](https://github.com/Hasib305/FinalCardiac/blob/master/343102222_1375054353054015_1633136556587328821_n.jpg)|![Hasib](https://github.com/Hasib305/FinalCardiac/blob/master/127815050_3525412287527814_2336707789911642915_n%20(1).jpg)|
 
 # CardiacRecord Android App
 
